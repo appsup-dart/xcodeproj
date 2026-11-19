@@ -17,6 +17,7 @@ part 'pbx/file_element.dart';
 part 'pbx/project.dart';
 part 'pbx/target.dart';
 part 'pbx/build_configuration.dart';
+part 'pbx/swift_package.dart';
 
 class ChildSnapshotView {
   final SnapshotView _rootSnapshotView;

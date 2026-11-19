@@ -44,8 +44,16 @@ abstract class PBXElement extends ChildSnapshotView {
         return XCBuildConfiguration._(rootSnapshotView, path);
       case 'XCConfigurationList':
         return XCConfigurationList._(rootSnapshotView, path);
+      case 'XCLocalSwiftPackageReference':
+        return XCLocalSwiftPackageReference._(rootSnapshotView, path);
+      case 'XCRemoteSwiftPackageReference':
+        return XCRemoteSwiftPackageReference._(rootSnapshotView, path);
+      case 'XCSwiftPackageProductDependency':
+        return XCSwiftPackageProductDependency._(rootSnapshotView, path);
     }
-    throw UnsupportedError('$isa not supported');
+    // Unknown object types must not break consumers that only need known types
+    // via [whereType].
+    return PBXObject._(rootSnapshotView, path);
   }
 
   /// The object universally unique identifier.
