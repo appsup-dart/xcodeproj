@@ -1,3 +1,7 @@
+## 0.2.4+3
+
+ - **FIX**: support Swift Package Manager project objects. ([4ab032e9](https://github.com/appsup-dart/xcodeproj/commit/4ab032e9f04bb886ecfca497963af349b12d759d))
+
 ## 0.2.4+2
 
  - **FIX**: uuids not unique when generated in same millisecond. ([2d87e7db](https://github.com/appsup-dart/xcodeproj/commit/2d87e7db3644706b557e52ea01c30b00710b4ed5))
